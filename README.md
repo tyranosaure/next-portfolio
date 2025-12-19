@@ -1,78 +1,36 @@
-# Ayoub's Portfolio
-
-Welcome to my portfolio! This is where I showcase my latest projects and skills.
-
-## Technologies Used
-
-Here are the technologies I used to develop my portfolio:
-
-- **Next.js:** A React-based framework for building server-side rendered (SSR) applications.
-- **Tailwind CSS:** A utility-first CSS framework for rapidly building custom user interfaces.
-- **Sanity:** A headless CMS for managing content that offers a great developer experience and flexibility.
-- **Framer Motion:** A library for creating smooth animations and interactions in React.
-- **GitHub:** A platform for hosting and collaborating on Git repositories.
-- **Vercel:** A cloud platform for deploying and hosting web applications with ease.
-
-I chose these technologies because they allowed me to develop a fast, responsive, and visually appealing portfolio that is easy to maintain and update. I enjoyed working with them and look forward to exploring more technologies in the future.
-
-## About Me
-
-[Brief introduction about yourself and your background]
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
 
-If you'd like to run my Next.js project locally, you can follow these steps:
-
-1. Clone the repository to your local machine using Git:
-
-```bash
-git clone https://github.com/tyranosaure/next-portfolio-manager.git
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd next-portfolio-manager
-```
-
-3. Install the project dependencies using npm or yarn:
-
-```bash
-npm install
-```
-
-or
-
-```bash
-yarn install
-```
-
-4. Start the development server:
+First, run the development server:
 
 ```bash
 npm run dev
-```
-
-or
-
-```bash
+# or
 yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-5. Open your web browser and go to [localhost:3000](http://localhost:3000)
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
- to view the running application.
+You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-That's it! Now you can explore the project and make changes as needed.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Contact Me
+## Learn More
 
-Feel free to contact me if you have any questions, comments, or business inquiries. You can reach me at:
+To learn more about Next.js, take a look at the following resources:
 
-- **Email:** ayoubbassou.pro@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/bassouayoub/
-- **GitHub:** https://github.com/tyranosaure
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-I look forward to hearing from you!
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-Thank you for visiting my portfolio!
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
